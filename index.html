@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>TetraNova</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <h1>✨ TetraNova</h1>
+
+  <div class="top-panel">
+
+    <div class="stats">
+
+      <div>
+        Score:
+        <span id="score">0</span>
+      </div>
+
+      <div>
+        High Score:
+        <span id="highScore">0</span>
+      </div>
+
+      <div>
+        Level:
+        <span id="level">1</span>
+      </div>
+
+      <div>
+        Lines:
+        <span id="lines">0</span>
+      </div>
+
+    </div>
+
+    <div class="next-piece">
+
+      <h3>Next</h3>
+
+      <canvas
+        id="nextCanvas"
+        width="120"
+        height="120"
+      ></canvas>
+
+    </div>
+
+  </div>
+
+  <canvas
+    id="gameCanvas"
+    width="300"
+    height="600"
+  ></canvas>
+
+  <div class="buttons">
+
+    <button id="startBtn">
+      Start
+    </button>
+
+    <button id="pauseBtn">
+      Pause
+    </button>
+
+    <button id="restartBtn">
+      Restart
+    </button>
+
+    <button id="endBtn">
+      End Game
+    </button>
+
+  </div>
+
+  <div class="controls">
+
+    ⬅ ➡ Move |
+    ⬆ Rotate |
+    ⬇ Fast Drop |
+    Space = Hard Drop
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

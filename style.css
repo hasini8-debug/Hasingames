@@ -1,0 +1,199 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+
+  min-height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  font-family:Arial,sans-serif;
+
+  background:
+    radial-gradient(circle at top left,
+    #4A148C,
+    transparent 35%),
+
+    radial-gradient(circle at bottom right,
+    #0D47A1,
+    transparent 35%),
+
+    linear-gradient(135deg,
+    #0a0a0a,
+    #111827);
+
+  color:white;
+}
+
+h1{
+
+  margin-top:20px;
+
+  font-size:44px;
+
+  letter-spacing:2px;
+
+  text-shadow:
+    0 0 15px rgba(255,255,255,0.3),
+    0 0 25px rgba(0,255,255,0.3);
+}
+
+.top-panel{
+
+  margin-top:20px;
+
+  display:flex;
+
+  gap:30px;
+
+  align-items:center;
+}
+
+.stats{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+  padding:20px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.12);
+
+  font-size:20px;
+
+  font-weight:bold;
+}
+
+.next-piece{
+
+  padding:20px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,0.12);
+
+  text-align:center;
+}
+
+#nextCanvas{
+
+  margin-top:10px;
+
+  background:#0b1220;
+
+  border-radius:15px;
+}
+
+#gameCanvas{
+
+  margin-top:25px;
+
+  background:
+    linear-gradient(145deg,
+    #111827,
+    #0b1220);
+
+  border-radius:25px;
+
+  border:3px solid rgba(255,255,255,0.1);
+
+  box-shadow:
+    0 0 30px rgba(0,255,255,0.15),
+    0 0 60px rgba(0,0,0,0.5);
+}
+
+.buttons{
+
+  margin-top:20px;
+
+  display:flex;
+
+  gap:15px;
+
+  flex-wrap:wrap;
+
+  justify-content:center;
+}
+
+button{
+
+  padding:14px 22px;
+
+  border:none;
+
+  border-radius:14px;
+
+  font-size:17px;
+
+  font-weight:bold;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+  box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover{
+
+  transform:scale(1.05);
+}
+
+#startBtn{
+  background:linear-gradient(135deg,#00c853,#64dd17);
+}
+
+#pauseBtn{
+  background:linear-gradient(135deg,#ff9800,#ffb74d);
+}
+
+#restartBtn{
+  background:linear-gradient(135deg,#00bcd4,#4dd0e1);
+}
+
+#endBtn{
+  background:linear-gradient(135deg,#ff1744,#ff616f);
+}
+
+.controls{
+
+  margin-top:20px;
+
+  margin-bottom:20px;
+
+  font-size:18px;
+
+  opacity:0.85;
+}
+
+@media(max-width:700px){
+
+  .top-panel{
+
+    flex-direction:column;
+  }
+
+  h1{
+    font-size:34px;
+  }
+}
